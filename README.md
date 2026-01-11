@@ -69,3 +69,51 @@ The script expects the following directory structure:
 - **SDK/Build Tools Not Found**: Check the paths defined at the top of `main.sh` and ensure they match your installed Android SDK versions.
 - **Keystore missing**: Run `gen_keys.sh` or create a keystore manually.
 - **ADB device not found**: Ensure your Android device is connected and debugging is enabled.
+
+## Gradle Features
+
+1. Declarative & Flexible Build Scripts
+- Uses Groovy or Kotlin DSL.
+- You describe what you want to build, and Gradle figures out how.
+- Supports custom logic, conditions, loops, and functions.
+
+2. Dependency Management
+- Automatically downloads dependencies from repositories (Maven Central, Google, etc.).
+- Handles transitive dependencies, conflict resolution, and version constraints.
+- Supports dependency locking, BOMs, and version catalogs.
+
+3. Incremental Builds & Build Caching
+- Only rebuilds what has changed.
+- Local and remote build cache speeds up repeated builds.
+- Tracks task inputs and outputs for up-to-date checks.
+
+4. Plugin-Based Architecture
+- Core functionality is extended via plugins.
+- Rich ecosystem: Java, Kotlin, Android, Spring Boot, application, publishing, etc.
+- You can write your own plugins.
+
+5. Multi-Project Builds
+- Supports large projects with multiple modules.
+- Handles inter-module dependencies and parallel execution.
+
+6. High Performance
+- Parallel task execution.
+- Configuration-on-demand.
+- Daemon process for faster subsequent builds.
+
+7. Custom Tasks & Build Logic
+- Define your own tasks.
+- Create reusable build logic in buildSrc or included builds.
+
+8. Toolchain & Language Support
+- Supports Java, Kotlin, Groovy, C/C++, Scala, Android, and more.
+- Toolchains allow building with specific JDK versions automatically.
+
+9. Testing & Quality Tools Integration
+- Built-in support for JUnit, TestNG, Spock.
+- Easy integration with code coverage, static analysis, formatting tools.
+
+10. Continuous Integration Friendly
+- Headless operation.
+- Rich command-line options.
+- Build scans for performance and diagnostics.
